@@ -63,7 +63,7 @@ The project follows a standard machine learning pipeline:
     ```bash
     pip install -r requirements.txt
     ```
-3.  **Place the dataset**: Ensure `water_potability.csv` is in the `data/` directory.
+3.  **Place the dataset**: Ensure `water_potability.csv` is in the directory.
 4.  **Run the Jupyter Notebook**:
     ```bash
     jupyter notebook notebooks/Water_Potability.ipynb
